@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' https://tile.openstreetmap.org">
+<title>Mapa do campus</title>
+<style>
+*{box-sizing:border-box}html,body,#mapa{width:100%;height:100%;margin:0;overflow:hidden}
+body{font:14px Roboto,Arial,sans-serif;color:#152f48;background:#e8eeed}
+#mapa{position:relative;touch-action:none;user-select:none;background-image:linear-gradient(#d5dfdf 1px,transparent 1px),linear-gradient(90deg,#d5dfdf 1px,transparent 1px);background-size:48px 48px}
+#ladrilhos,#marcas{position:absolute;inset:0;pointer-events:none}
+#ladrilhos img{position:absolute;pointer-events:none;border:0}
+button{font:inherit;font-weight:600;border:1px solid #bbcad5;background:white;color:#204e86;border-radius:8px;min-height:44px;min-width:44px}
+button:focus-visible,a:focus-visible{outline:3px solid #0a509d;outline-offset:2px}
+#acoes{position:absolute;top:8px;left:8px;display:flex;gap:5px}
+#zoom{position:absolute;bottom:23px;right:8px;display:flex;flex-direction:column;gap:2px}
+#zoom button{font-size:23px}
+#creditos{position:absolute;bottom:0;right:0;padding:3px 6px;background:#fff;color:#214f91;font-size:12px}
+.marca{position:absolute;pointer-events:auto;transform:translate(-50%,-100%);width:44px;height:44px;border:0;background:transparent;display:grid;align-items:end;justify-items:center;padding:0 0 3px}
+.marca span{background:#17695b;color:white;border:2px solid white;border-radius:50% 50% 50% 0;width:29px;height:29px;transform:rotate(-45deg);box-shadow:0 1px 4px #38464d}
+.marca b{display:grid;place-items:center;transform:rotate(45deg);height:100%;font-size:14px}
+.marca span img{width:19px;height:19px;object-fit:contain;transform:rotate(45deg);filter:brightness(0) saturate(100%) invert(25%) sepia(19%) saturate(1788%) hue-rotate(169deg) brightness(91%)}
+.marca.elevador span{background:#214f91}.marca.obstaculo span{background:#994109}.marca[aria-pressed=true] span{outline:3px solid #192e41}
+#posicao{position:absolute;z-index:1;transform:translate(-50%,-50%);width:19px;height:19px;background:#1876d2;border:3px solid #fff;border-radius:50%;box-shadow:0 0 0 10px #1876d237,0 1px 4px #15324d80;pointer-events:none}
+#acoes,#zoom,#creditos,#aviso{z-index:2}
+#aviso{position:absolute;bottom:5px;left:5px;max-width:68%;font-size:12px;padding:4px 7px;min-height:32px}
+#acoes button{padding:0 9px}
+</style></head><body>
+<div id="mapa" role="region" aria-label="Mapa. Toque para cadastrar um ponto.">
+<div id="ladrilhos"></div><div id="posicao" role="img" aria-label="Sua localização" hidden></div><div id="marcas"></div></div>
+<div id="acoes"><button id="campus">Ver campus</button><button id="cadastro" aria-label="Cadastrar ponto no centro do mapa">Cadastrar no centro</button></div>
+<div id="zoom"><button id="mais" aria-label="Aumentar zoom">+</button><button id="menos" aria-label="Diminuir zoom">−</button></div>
+<button id="aviso" hidden>Mapa sem conexão · Tentar novamente</button>
+<a id="creditos" href="https://www.openstreetmap.org/copyright">© colaboradores do OpenStreetMap</a>
+<script src="/mapa.js"></script></body></html>

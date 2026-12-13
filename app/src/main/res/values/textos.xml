@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Mapa Acessível UNIR</string>
+    <string name="minha_localizacao">Minha localização</string>
+    <string name="localizando">Localizando…</string>
+    <string name="excluir_ponto">Excluir ponto</string>
+    <string name="confirmar_exclusao_ponto">Deseja excluir “%1$s” do mapa?</string>
+    <string name="confirmar_exclusao">Excluir</string>
+    <string name="erro_exclusao_ponto">Não foi possível excluir o ponto. Tente novamente.</string>
+    <string name="ponto_excluido">Ponto excluído</string>
+</resources>

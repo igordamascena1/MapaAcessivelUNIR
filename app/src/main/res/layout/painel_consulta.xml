@@ -1,0 +1,21 @@
+<com.example.mapaacessivelunir.PainelConsulta xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/gelo" android:fillViewport="false">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+            <com.example.mapaacessivelunir.RosaDosVentos android:id="@+id/rosa" android:layout_width="56dp" android:layout_height="56dp"
+                android:focusable="true" android:foreground="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Bússola, alinhar mapa ao norte"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bússola" android:textColor="@color/secundario" android:textSize="13sp"/>
+                <TextView android:id="@+id/orientacao" style="@style/TextoMapa" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Aguardando sensores…" android:textSize="16sp" android:textStyle="bold"/>
+            </LinearLayout>
+            <Button android:id="@+id/listar" style="@style/BotaoMapa" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pontos (0)"/>
+        </LinearLayout>
+        <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="4dp" android:background="#C9D5DD"/>
+        <TextView android:id="@+id/nomePonto" style="@style/TextoMapa" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:textStyle="bold" android:text="Cadastrar um ponto"/>
+        <TextView android:id="@+id/resumo" style="@style/TextoMapa" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/secundario" android:textSize="14sp" android:text="Toque no mapa onde encontrou uma rampa, um elevador ou um obstáculo."/>
+        <TextView android:id="@+id/endereco" style="@style/TextoMapa" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/secundario" android:textSize="14sp" android:visibility="gone"/>
+        <Button android:id="@+id/excluirPonto" style="@style/BotaoMapa" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="@string/excluir_ponto" android:visibility="gone"/>
+    </LinearLayout>
+</com.example.mapaacessivelunir.PainelConsulta>
+

@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#FFFFFF">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="6dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="5dp" android:paddingBottom="5dp">
+            <ImageView android:layout_width="44dp" android:layout_height="44dp" android:src="@drawable/marca_unir" android:importantForAccessibility="no" android:scaleType="fitCenter"/>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="9dp" android:orientation="vertical">
+                <TextView style="@style/TextoMapa" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mapa acessível" android:textSize="21sp" android:textStyle="bold"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Campus de Porto Velho" android:textColor="@color/secundario" android:textSize="13sp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <ImageButton android:id="@+id/localizar" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless" android:scaleType="center"
+            android:src="@drawable/icone_localizacao" android:contentDescription="@string/minha_localizacao"/>
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:scrollbars="none" android:fillViewport="false">
+        <LinearLayout android:id="@+id/filtros" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" android:paddingStart="10dp" android:paddingEnd="10dp" android:gravity="center_vertical"/>
+    </HorizontalScrollView>
+    <WebView android:id="@+id/mapa" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:contentDescription="Mapa interativo do campus"/>
+</LinearLayout>

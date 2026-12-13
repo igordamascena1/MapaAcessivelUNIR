@@ -1,0 +1,20 @@
+<resources>
+    <color name="azul_unir">#214F91</color>
+    <color name="tinta">#152F48</color>
+    <color name="secundario">#42596D</color>
+    <color name="gelo">#F3F7FA</color>
+    <style name="TextoMapa" parent="@android:style/Widget.TextView">
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="BotaoMapa" parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/azul_unir</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+    </style>
+</resources>
+
